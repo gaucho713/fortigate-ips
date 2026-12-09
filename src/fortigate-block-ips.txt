@@ -4,7 +4,7 @@
 # Typically VPN hubs that are actively used by attackers in other countries
 # File Version : 2026.12.05
 
-# 2026.12.09 --- Add AS53340 - VegasNAP
+# 2026.12.09 --- Add AS53340 - VegasNAP && AS398324 - Censys
 # 2026.08.05 --- Add AS9009 - m247 && AS62240 Clouvider - more subnets
 # 2026.06.17 --- Add AS395092 - Shock Hosting && AS44559 - IT HOSTLINE LTD
 # 2026.05.27 --- Add AS214036 - UltraHost && AS62240 - Clouvider && AS212238 — Datacamp Limited && AS19318 — Interserver, Inc
@@ -16299,3 +16299,20 @@
 204.144.59.0/24
 206.191.192.0/19
 208.95.255.0/24
+66.132.148.0/24
+66.132.153.0/24
+66.132.159.0/24
+66.132.172.0/24
+66.132.175.0/24
+66.132.180.0/24
+66.132.186.0/24
+66.132.195.0/24
+66.132.198.0/24
+66.132.209.0/24
+66.132.224.0/24
+66.132.228.0/24
+66.234.1.0/24
+162.142.125.0/24
+167.94.138.0/24
+167.248.133.0/24
+206.168.35.0/24
