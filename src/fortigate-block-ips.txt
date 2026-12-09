@@ -2,7 +2,7 @@
 # Please do not delete this file.
 # This list is constantly updated with security threats and the firewall blocks them
 # Typically VPN hubs that are actively used by attackers in other countries
-# File Version : 2026.08.05
+# File Version : 2026.12.05
 
 # 2026.08.05 --- Add AS9009 - m247 && AS62240 Clouvider - more subnets
 # 2026.06.17 --- Add AS395092 - Shock Hosting && AS44559 - IT HOSTLINE LTD
@@ -16257,3 +16257,4 @@
 217.9.250.0/24
 219.160.0.0/13
 193.8.186.0/24
+47.254.160.0/19
